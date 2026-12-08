@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My work in the LABDA doctoral network · Khashayar Fathinejad</title>
+<meta name="description" content="An overview of my doctoral project in the LABDA Marie Skłodowska-Curie doctoral network, with its reports and outputs.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="site-head">
+    <a class="name" href="../">Khashayar Fathinejad</a>
+    <nav>
+      <a href="../">Posts</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </header>
+
+  <article>
+    <div class="meta">8 December 2026 · <span class="tag">LABDA</span><span class="tag">Research</span></div>
+    <h1>My work in the LABDA doctoral network</h1>
+
+    <p>
+      <a href="https://labda-project.eu">LABDA</a> (Learning Network for Advanced Behavioural
+      Data Analysis) is a doctoral network funded by the European Union under the Marie
+      Skłodowska-Curie Actions. It brings together researchers in data science, epidemiology,
+      public health and wearable technology to develop better ways of analysing the
+      24/7 movement behaviour data that wearable sensors collect: physical activity,
+      sedentary time and sleep.
+    </p>
+
+    <h2>My project</h2>
+    <!-- EDIT: describe your project in your own words -->
+    <p>
+      My part of the network, based at Leiden University, sits where machine learning meets causality. The aim is to
+      develop algorithms that can find causal relationships between behavioural indicators
+      and health outcomes, rather than only correlations.
+    </p>
+    <p class="placeholder">A fuller write-up of the methods and results is coming soon.</p>
+
+    <h2>Reports and outputs</h2>
+    <!--
+      EDIT: when you have a report, replace the placeholder with a list like this
+      (upload the PDF to the "reports" folder of the repository first):
+      <ul>
+        <li><a href="../reports/report-name.pdf">Report title</a> (Month Year)</li>
+      </ul>
+    -->
+    <p class="placeholder">Reports and other project outputs will be listed here as they are published.</p>
+
+    <div class="funding">
+      <svg width="66" height="44" viewBox="0 0 810 540" role="img" aria-label="Flag of the European Union">
+        <rect width="810" height="540" fill="#003399"/>
+        <g fill="#ffcc00" id="eu-stars"></g>
+      </svg>
+      <p>
+        This project has received funding from the European Union’s Horizon Europe research and
+        innovation programme under the Marie Skłodowska-Curie grant agreement No&nbsp;101072993.
+        Views and opinions expressed are those of the author only and do not necessarily reflect
+        those of the European Union or the European Research Executive Agency (REA). Neither the
+        European Union nor the granting authority can be held responsible for them.
+      </p>
+    </div>
+  </article>
+
+  <footer class="site-foot">
+    © 2026 Khashayar Fathinejad · <a href="../">All posts</a>
+  </footer>
+
+</div>
+<script>
+  // Draws the 12 gold stars of the EU flag.
+  (function () {
+    var g = document.getElementById('eu-stars');
+    if (!g) return;
+    var ns = 'http://www.w3.org/2000/svg';
+    for (var i = 0; i < 12; i++) {
+      var a = i * Math.PI / 6, cx = 405 + 180 * Math.sin(a), cy = 270 - 180 * Math.cos(a), pts = [];
+      for (var k = 0; k < 10; k++) {
+        var r = k % 2 === 0 ? 30 : 11.46, t = k * Math.PI / 5;
+        pts.push((cx + r * Math.sin(t)).toFixed(2) + ',' + (cy - r * Math.cos(t)).toFixed(2));
+      }
+      var p = document.createElementNS(ns, 'polygon');
+      p.setAttribute('points', pts.join(' '));
+      g.appendChild(p);
+    }
+  })();
+</script>
+</body>
+</html>

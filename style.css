@@ -1,0 +1,81 @@
+/* Shared styles for every page of the blog. */
+:root {
+  --ink: #1d232b;
+  --muted: #5f6873;
+  --line: #e6e8eb;
+  --accent: #2b5d8a;
+  --bg: #fdfdfc;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font: 18px/1.7 var(--serif);
+  color: var(--ink);
+  background: var(--bg);
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 0 22px; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+
+/* Top bar */
+.site-head {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 16px;
+  padding: 28px 0; border-bottom: 1px solid var(--line);
+  font: 15px/1.2 var(--sans);
+}
+.site-head .name { font-weight: 650; color: var(--ink); text-decoration: none; font-size: 17px; }
+.site-head nav a { color: var(--muted); text-decoration: none; margin-left: 18px; }
+.site-head nav a:hover, .site-head nav a[aria-current] { color: var(--ink); }
+
+/* Home */
+.intro { padding: 56px 0 40px; }
+.intro h1 { font-size: 34px; line-height: 1.2; margin: 0 0 14px; font-weight: 600; }
+.intro p { margin: 0; color: var(--muted); font-size: 19px; }
+.section-label {
+  font: 600 13px/1 var(--sans); letter-spacing: .09em; text-transform: uppercase;
+  color: var(--muted); margin: 0 0 8px;
+}
+.post-list { list-style: none; margin: 0; padding: 0; }
+.post-list li { padding: 22px 0; border-bottom: 1px solid var(--line); }
+.post-list a.title { font-size: 21px; font-weight: 600; text-decoration: none; color: var(--ink); }
+.post-list a.title:hover { color: var(--accent); }
+.post-list p { margin: 6px 0 0; color: var(--muted); font-size: 16px; }
+.meta { font: 14px/1.4 var(--sans); color: var(--muted); }
+
+/* Post */
+article { padding: 48px 0 24px; }
+article h1 { font-size: 34px; line-height: 1.2; margin: 8px 0 28px; font-weight: 600; }
+article h2 { font-size: 23px; margin: 40px 0 10px; font-weight: 600; }
+article ul { padding-left: 22px; }
+.placeholder {
+  border: 1px dashed #cfd4da; border-radius: 8px; padding: 16px 20px;
+  color: var(--muted); background: #fff; font-size: 16px;
+}
+.tag {
+  display: inline-block; font: 600 12px/1 var(--sans); letter-spacing: .05em;
+  padding: 5px 9px; border-radius: 999px; background: #eef3f8; color: var(--accent);
+  margin-right: 6px; text-decoration: none;
+}
+
+/* EU funding box (used only on LABDA posts) */
+.funding {
+  display: flex; gap: 16px; align-items: center; margin-top: 40px;
+  padding: 18px 20px; border: 1px solid var(--line); border-radius: 8px; background: #fff;
+}
+.funding svg { flex: 0 0 auto; }
+.funding p { margin: 0; font: 14px/1.5 var(--sans); color: var(--muted); }
+
+/* Footer */
+.site-foot {
+  margin-top: 56px; padding: 28px 0 56px; border-top: 1px solid var(--line);
+  font: 14px/1.5 var(--sans); color: var(--muted);
+}
+.site-foot a { color: var(--muted); }
+
+@media (max-width: 560px) {
+  body { font-size: 17px; }
+  .intro h1, article h1 { font-size: 28px; }
+  .site-head nav a { margin-left: 12px; }
+}
